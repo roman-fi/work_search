@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "18c30d05f73c65e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "0ec266d473fb464f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1f16d7fd383fabf2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CVs_md/18_MIND_SolutionsArchitect.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "18_MIND_SolutionsArchitect"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e6036f8859f6ffb9",
+    "type": "split",
+    "children": [
+      {
+        "id": "a51c7686f79cfb19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82cd304861e48c16",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f629ffe4116e7c35",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "(rom)",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5e85cbcb28f87ea0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fdb61ea535f1d0c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f7ea1fc882d6dd8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "010b4cab3390b57d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CVs_md/16_Upwind_GlobalTechSupportMgr.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 16_Upwind_GlobalTechSupportMgr"
+            }
+          },
+          {
+            "id": "505c189b7268bd5f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CVs_md/16_Upwind_GlobalTechSupportMgr.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 16_Upwind_GlobalTechSupportMgr"
+            }
+          },
+          {
+            "id": "ce3413f505ad802d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6ad8ba2ad98d8021",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CVs_md/16_Upwind_GlobalTechSupportMgr.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 16_Upwind_GlobalTechSupportMgr"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "1f16d7fd383fabf2",
+  "lastOpenFiles": [
+    "~$alon_search.xlsx",
+    "alon_search.xlsx",
+    "alon_search.xslx",
+    "Alon Hoffman CV.pdf",
+    "CVs_pdf(ready)/Roman Filkovsky - MIND_SolutionsArchitect.pdf",
+    "CVs_md/17_Evinced_TAM.md",
+    "CLAUDE.md",
+    "job-search-profile.md",
+    "~$CSM_TCSM_Jobs_TelAviv.xlsx",
+    "CVs_pdf(ready)/CV_Roman-Filkovsky-TAM.pdf",
+    "Giuliana_Alderisi_HM_Interview_Brief.md",
+    "CVs_md/01_MongoDB_CSM.md",
+    "CVs_md/04_Utila_ScaleCSM.md.tmp.61480.ec93875d33a2",
+    "ScaleOps_TAM_Lead_CoverLetter.md",
+    "MongoDB_CSM_Interview_Cheatsheet.md",
+    "CVs_pdf(ready)/Roman Filkovsky Cover Letter - ScaleOps_TAM_Lead_CoverLetter.pdf",
+    "ScaleOps_TAM_Lead_CV.md",
+    "CVs_pdf(ready)/Roman Filkovsky - ScaleOps_TAM_Lead_CV.pdf",
+    "CVs_md/06_CheckPoint_CSMOps.md",
+    "CVs_md/02_Fireberry_SeniorCSM.md",
+    "CVs_md/03_Redis_CSM.md",
+    "CVs_md/04_Utila_ScaleCSM.md",
+    "CVs_md/05_Insait_CSM.md",
+    "CVs_md/16_Upwind_GlobalTechSupportMgr.md",
+    "CoverLetters/16_Upwind_GlobalTechSupportMgr.md",
+    "CoverLetters/09_Wiz_TAM.md",
+    "CVs_pdf(ready)/Roman Filkovsky - Upwind_GlobalTechSupportMgr.pdf",
+    "CVs_md/07_AWS_TAM.md",
+    "CoverLetters/03_Redis_CSM.md",
+    "CoverLetters/01_MongoDB_CSM.md",
+    "CVs/06_CheckPoint_CSMOps.md",
+    "CVs_md/15_CheckPoint_CSM_EMEA.md",
+    "CVs_md/14_Mize_CSTLeamd.md",
+    "CVs_md/13_Team8_CyberTCSM.md",
+    "CVs_md/12_Coralogix_TL_TAM.md",
+    "CVs_md/11_JFrog_TSM.md"
+  ]
+}
