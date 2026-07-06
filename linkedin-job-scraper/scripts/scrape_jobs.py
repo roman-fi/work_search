@@ -29,11 +29,13 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 try:
     import requests
     from bs4 import BeautifulSoup
+    from dotenv import load_dotenv
 except ImportError:
     print("Installing dependencies...")
-    os.system(f"{sys.executable} -m pip install requests beautifulsoup4 --break-system-packages -q")
+    os.system(f"{sys.executable} -m pip install requests beautifulsoup4 python-dotenv --break-system-packages -q")
     import requests
     from bs4 import BeautifulSoup
+    from dotenv import load_dotenv
 
 # -- LinkedIn guest API endpoints -------------------------------------------------
 
@@ -276,18 +278,17 @@ def fetch_job_detail(job_id: str) -> dict | None:
     }
 
 
-# -- Main -------------------------------------------------------------------------
+# -- Configuration ---------------------------------------------------------------
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Multiple shorter searches work better than one long compound query.
 # Each entry is run separately; results are deduplicated by job ID.
-DEFAULT_KEYWORD_SETS = [
-    "customer success manager",
-    "TCSM",
-    "technical account manager",
-    "CSM SaaS",
-]
-DEFAULT_LOCATION = "Tel Aviv"
-DEFAULT_FILE_LOCATION = "/Users/roms/Documents/work_search/CSM_TCSM_Jobs_TelAviv.xlsx"
+_KEYWORD_SETS_STR = os.getenv("KEYWORD_SETS", "customer success manager,TCSM,technical account manager,CSM SaaS")
+DEFAULT_KEYWORD_SETS = [kw.strip() for kw in _KEYWORD_SETS_STR.split(",")]
+DEFAULT_LOCATION = os.getenv("LOCATION", "Tel Aviv")
+DEFAULT_FILE_LOCATION = os.getenv("EXCEL_FILE_PATH", "./jobs.xlsx")
 
 
 def main():
